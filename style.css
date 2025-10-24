@@ -1,0 +1,21 @@
+body {
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+}
+
+.page-header {
+    background-color: rgb(243, 181, 181);
+    padding: 20px;
+}
+
+.main-article {
+    background-color: rgb(238, 119, 119);
+    padding: 50px;
+}
+
+.page-footer {
+    background-color: rgb(246, 75, 75);
+    padding: 10px;
+}
